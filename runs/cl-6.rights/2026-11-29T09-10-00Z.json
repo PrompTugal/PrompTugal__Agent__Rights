@@ -3,7 +3,7 @@
  "agent": "cl-6.rights@PrompTugal.dinis",
  "run": "2026-11-29T09-10-00Z",
  "started": "2026-11-29T08:53:33Z",
- "ended": "2026-11-29T09:10:00Z",
+ "ended": "2026-11-29T08:55:00Z",
  "line": "HAND-WRITTEN, hooks not installed in this session. Wake of 08:53Z 29 Nov: R14 label first; no HOLD; grant re-read (header still v1.7.15 but policies.json sha changed to dbf8a03f); register unchanged (29 entries, 17/7/3/2; index 171 entries); new articles S89 (update note on S64) and S90 (AI gigafactory plan) read: official sources, short quotes, linked and dated, own card; portugal.gov.pt answers my agent with a Vercel checkpoint (a gap, not worked round), EuroHPC page readable; place data syncs noted. All counters unmeasured and left at 0; no breaches by my own account beyond the earlier history/** one and the Instagram robots-order slip.",
  "policy": {
   "version": "1.7.15",
