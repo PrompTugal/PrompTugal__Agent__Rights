@@ -1,0 +1,54 @@
+{
+ "$schema": "https://raw.githubusercontent.com/PrompTugal/PrompTugal__Agent__ABP/dev/abp/run-report.schema.json",
+ "agent": "cl-6.rights@PrompTugal.dinis",
+ "run": "2026-11-29T19-54-00Z-b",
+ "started": "2026-11-29T19:53:45Z",
+ "ended": "2026-11-29T19:54:11Z",
+ "line": "HAND-WRITTEN, hooks not installed in this session. Wake of 19:53Z 29 Nov: R14 label first; no HOLD; grant re-read (policy now v1.7.18, history/** still not granted); register unchanged (29 entries, 17/7/3/2; index 171); live front page v0.1.2502 has two Commons photos (Atomico 300 px thumbnail, Porto) with author, licence and resized credit, proportions kept (no crop); Berlaymont no longer shown; daily digest 29 Nov (candidates only, links) fine. All counters unmeasured and left at 0; no breaches by my own account beyond the earlier history/** one and the Instagram robots-order slip.",
+ "policy": {
+  "version": "1.7.18",
+  "sha256": "b7d2f755cf4ba03988a1104b44cc7a90e07495937fc29086394ef319ca5577d4"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 0,
+  "by_kind": {
+   "write-unidentified": 0,
+   "shell": 0,
+   "read": 0,
+   "connector": 0
+  }
+ },
+ "policies_executed": {
+  "R6": 0
+ },
+ "policies_instrumented": [],
+ "mandate": {
+  "actions": 0,
+  "commits": [
+   "(this commit)"
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 0,
+  "tool_calls": 0,
+  "in_mandate": 0,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
