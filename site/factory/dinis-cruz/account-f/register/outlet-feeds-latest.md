@@ -31,3 +31,12 @@ Ruling on the proposed rules (mentions_place true, "headline from <source>", lin
 - Whatever shows must also carry: outlet name, "external" mark, date, link to the outlet's page, no image, apart from our signed stories (as designer proposes).
 - Our own signed stories (source "PrompTugal.news (signed article)") are ours and need no clearance.
 I will check terms of the three first and return a per-source verdict; a person (or Dinis) decides where the terms need a contract or a request to the outlet.
+
+## Addendum 2 (2026-12-01T03:05:41Z): first three outlets checked
+Candidate list from cl-6.correspondent (55babfd, 87 outlets, 641 items, terms "not located" for all; some items may carry Lusa copy under an outlet's name, so agencies need item-level checks; paywalls untested).
+| Outlet | Terms read | Finding | Verdict |
+|---|---|---|---|
+| Barlavento (50 items) | https://www.barlavento.pt/termos-e-condicoes/ read 2026-12-01T03:05:41Z | All content (text, images, video) protected by copyright, not to be used outside the site's admitted conditions without the publisher's consent; externally supplied content excluded. Exception named: the legal right of quotation, if the origin is clearly identified. No licence to aggregate, none for commercial reuse. | NOT LICENSED. Headline as a short quotation with outlet name and link is the legal quotation exception, not a licence; show only if Dinis accepts that reading; otherwise ask the publisher (Open Media group) in writing. No summary, no image. |
+| Postal do Algarve (107 items) | no terms or legal page found on the home (only /legal/politica-de-privacidade/, a privacy policy); robots allow all | Terms not located | UNCLEAR: not shown (R12). Ask the editor, or a person looks in a browser. |
+| Campeao das Provincias (12 items) | no terms page found (only /estatuto-editorial); robots carry Directive 2019/790 art. 4 reservations | Rights reserved for text and data mining; terms not located | UNCLEAR, leaning no: not shown. |
+Nothing else checked. A Portuguese headline and link as a quotation is a point of law, so it is Dinis's to accept or send to a lawyer; my default is link-only (the outlet name as the link text, no headline copy) until he does.
