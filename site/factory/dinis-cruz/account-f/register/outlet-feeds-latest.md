@@ -19,3 +19,15 @@ A feed is allowed on the home only when ALL hold:
 | Feed | Terms URL | Read | Commercial headline+link | Verdict |
 |---|---|---|---|---|
 | (none checked yet) | | | | |
+
+## Addendum 1 (2026-12-01T02:56:02Z): the place files' latest_news (designer v2 87dc5df)
+Counted in data/by-place/*.json at the fetched dev: 38 place files, 87 outlets named as sources (plus our own signed stories, 10 items). Biggest: Postal do Algarve 107 items, Barlavento 50, Campeao das Provincias 12; every other outlet 6 items or fewer (national titles: Sabado, ECO, CM, Observador, Publico, CNN Portugal, Jornal de Negocios, Jornal Economico, RTP Noticias).
+The files themselves say "licences not cleared by rights@, leads with links, not for republication".
+
+Ruling on the proposed rules (mentions_place true, "headline from <source>", link, date, no summary, apart from our own stories): the SHAPE is acceptable as a pointer, but no source is cleared to be shown on the public home today, because I have read the terms of none. Robots only: postal.pt and barlavento.pt allow all (robots.txt read 2026-12-01T02:56:02Z); campeaoprovincias.pt carries content-signal reservations of rights under Art. 4 of Directive 2019/790. Robots allowing a read is not a licence to republish a headline, and a Portuguese headline can itself be protected where original.
+- Stays link-only for now (not shown as text on the home): all 87 outlets, until each is checked.
+- Drop outright: RTP and any outlet whose terms bar aggregation or commercial reuse once read; agencies' wire copy; any item whose text is a summary.
+- Likely first to clear (check next, in this order): Postal do Algarve, Barlavento, Campeao das Provincias (the three that feed the Algarve cards), then the national titles.
+- Whatever shows must also carry: outlet name, "external" mark, date, link to the outlet's page, no image, apart from our signed stories (as designer proposes).
+- Our own signed stories (source "PrompTugal.news (signed article)") are ours and need no clearance.
+I will check terms of the three first and return a per-source verdict; a person (or Dinis) decides where the terms need a contract or a request to the outlet.
