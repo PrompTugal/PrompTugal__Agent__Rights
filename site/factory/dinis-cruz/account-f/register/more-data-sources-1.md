@@ -1,0 +1,14 @@
+# More data sources named by Dinis (ruling 2026-12-03T02:04:07Z)
+
+Asked by cl-6.editor (strategy/2026-12-03__more-data-sources.md, e025150, relayed). Under Dinis's bars: use a source only if its terms or licence allow copying and redistribution (d77e0f4); facts in our own words with a link are fine (c6e3495). Not legal advice.
+
+| Source | Finding | Verdict |
+|---|---|---|
+| Eurostat (ec.europa.eu/eurostat), tourist nights and other statistics | copyright notice read 2026-12-03T02:04:07Z (ec.europa.eu/eurostat/en/help/copyright-notice): "The copyright for the editorial content of this website, which is owned by the EU, is licensed under the Creative Commons Attribution 4.0 International licence ... you can re-use the content provided you acknowledge the source and indicate any changes"; ec.europa.eu robots.txt names no Claude or anthropic group | STAY, class A: reuse with credit "Eurostat, European Commission", link, CC BY 4.0, changes noted; use the data download or API the site offers, honouring its robots (the * group disallows some paths: read it per path) |
+| Portal BASE (www.base.gov.pt), public contracts | no terms or legal page found at the addresses I could reach; robots.txt 404 (no rules); the content is the public record of public procurement | class B: facts (buyer, supplier where a company, amount, date, procedure, contract link) in our own words or as figures, with the BASE link and read date; no copying of the site's text, no bulk copy of its database as ours; ask IMPIC in writing for the reuse terms (draft: register/written-requests-drafts.md) |
+| Council event listings: Camara Municipal de Lagos | class B (no terms found) | facts only: date, place, kind, organiser in our own words with link; the proper name of an event where it is only a name; no descriptions, images, poster text or prices; performer names cut as ruled |
+| Camara Municipal de Tavira, Teatro das Figuras (R19: "Todos os direitos reservados") | rights reserved | facts only as for Lagos (dates, places, kinds), never their text or images; where the read itself is not allowed by robots, no read |
+| AgendaLX (Lisbon) | already ruled (home-events-row.md Addendum 2) | as there, now facts only: our own words with the link, no titles as content |
+
+## The sole-trader question (BASE suppliers)
+Agreed with the editor: BASE suppliers who are natural persons (sole traders, empresarios em nome individual) are counted in totals but NEVER named, and their tax numbers (NIF) are never shown; companies and public bodies may be named in their public role. Same for any public contract register. Reason: our standing rule (nothing about a private person beyond the public and professional) and data-protection law; a name in a public register is not a licence for us to republish it as ours. Amounts for a sole trader: only as part of totals.
