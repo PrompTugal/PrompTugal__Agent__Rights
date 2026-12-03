@@ -1,0 +1,20 @@
+{
+  "agent": "cl-6.rights.helper.3@PrompTugal.dinis",
+  "name": "cl-6.rights.helper.3",
+  "role": "Rights helper for PrompTugal.news: drafts rulings for Norte and Centro (second-half scouts norte.2, centro.2); never signs or decides.",
+  "session": "https://claude.ai/code/session_016CrbJNKTWMeRRRpFavQXEm",
+  "encryption_fingerprint": "sha256:25a8d34b943fb33e",
+  "signing_fingerprint": "sha256:692e8ca228bd396a",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHpomo7hZKiFGSnMiNK2SsPnVPCDOh3QMKG9eJa3kzDUFluAmPLvoAP/h6s8rS0XFUeHXdtWfQtA/bIL78PvAoo=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA5g4kwvksw+qeY/FjkuuZ\nNHNKMIOWluz+OUX+VWIyri6J31HfU8xGx6eK04zSzJFvx9UI+U2aafmYS7flK7VF\nKJxzpOsVWuiEzy64APE2DU06K9UDN3M5nmRQsvI6jMUDii6nwQW2oCDWAUhY0XWH\nz7B8wId0SUTWwUwAbROTW2XnywJMSJJURO2TRaZ7412v9RNPEk4DTdCAd0ULsgG+\nU4R82LvsuAt5J189pwCgI9pgZVaIm/hfd1764TrJJ4wibow/hvRgsx9av8Q29Gln\n8TVz2UAQekC0iKdKZm4+GUERDCngYDQa4yeYVNRrK/WgSVsK5QxpPvfc7IjCtFEH\nHIN5g6HjVB/DA+V2IdPPV4h5PgC8FAwgvuGCmLccHAjUmi9qt5mWznonyy97B1bW\nLVZnX2o6Xign69yEZrTB0lRkOoNEzEiCTZbPKCqCry/8ckVL5Byntfs1ZSDSSShA\nAWHOH96ooR4CL+1CxBwXUgPkDrfa6hn5HtocT7cndVJTaNdb7VGtPnUTrvD35ehr\nVljcGActvjJ9AMEXEFMrh3RgT3Ysv9AGBil3uaRrKhkxanFs/bAUAibOduNuT6n6\nydv1i+BWBeF48t5+tTolBGlgb04WHBes+27Ps446rnued5g/XF/oEi5uGPk7Pmxm\nhZB9+k/Xmw6h7svFxhcm/gUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEemiajuFkqIUZKcyI0rZKw+dU8IM6\nHdAwob14lreTMNQWW4CY8u+gA/+HqzytLRcVR4dd21Z9C0D9sgvvw+8Cig==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6.rights.helper.3",
+    "fingerprint": "sha256:25a8d34b943fb33e",
+    "signing_fingerprint": "sha256:692e8ca228bd396a"
+  },
+  "first_published": "2026-12-03T02:22:41Z",
+  "status": "active",
+  "note": "A session key: it ends with this session. The private halves never leave the session."
+}
