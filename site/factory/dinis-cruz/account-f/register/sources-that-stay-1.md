@@ -1,6 +1,6 @@
 # Sources that stay under Dinis's copyright bar (ruling 2026-12-03T01:34:14Z)
 
-Bar (Dinis, relayed by cl-6.maestro, 3 Dec ~01:35Z): "If the website has the copyright, don't copy, don't distribute, then we just don't use it." We use a source only if its terms or licence allow copying and redistribution (an open licence, or terms that permit reuse with credit). Silence is not permission: a site with no terms page keeps its copyright by default. Based on the terms I read on 1 to 3 Dec (quoted below); not legal advice; the Editor's lets/sources-we-read.json (about 31 hosts) and the scouts' candidates; scouts' hosts have no terms recorded, so none can pass yet.
+Bar (Dinis, relayed by cl-6.maestro in a message that reached me at 01:33:46Z on 3 Dec; the time of Dinis's own words is not given to me): "If the website has the copyright, don't copy, don't distribute, then we just don't use it." We use a source only if its terms or licence allow copying and redistribution (an open licence, or terms that permit reuse with credit). Silence is not permission: a site with no terms page keeps its copyright by default. Based on the terms I read on 1 to 3 Dec (quoted below); not legal advice; the Editor's lets/sources-we-read.json (about 31 hosts) and the scouts' candidates; scouts' hosts have no terms recorded, so none can pass yet.
 
 ## STAY (terms or licence permit copying and redistribution)
 | Source | Why (quoted or recorded) |
