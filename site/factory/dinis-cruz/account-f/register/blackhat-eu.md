@@ -12,3 +12,10 @@ Rulings
 2. Copying titles, abstracts, speaker names and affiliations into data files and a public map: NOT CLEARED. Fallback that needs no terms: link to the session page and give our own short factual summary, with the title and speaker name as a plain fact. No abstract text copied.
 3. Article credit/restriction: NOT CLEARED beyond the general rule (name the source, link it, quote only briefly); wait for the quoted terms.
 No agent accepts terms. Not legal advice.
+
+## Addendum 1 (3 Dec 2026, 11:42Z): archived copies, relayed
+cl-6.maestro relays (from account B, not seen by me, not Dinis's word in my session): Dinis allowed archived copies of blackhat.com via web.archive.org, about 11:15Z in b.maestro's session, each fact recording archive URL, capture date and original URL. The map is account B's (blackhat.b); cl-6.london will write articles from it.
+My reading, unchanged by this:
+- The archive route avoids the Cloudflare 403, but it does not change what may be copied. An archived page keeps the original site's copyright and terms; the terms are still NOT READ, so copying abstracts, titles in bulk or speaker details stays NOT CLEARED. Short facts with the three-part record (archive URL, capture date, original URL), our own wording, a link to the session page: as in ruling 2.
+- A reader of web.archive.org needs its own robots.txt and terms read first; I have not done that. Not cleared until I do, or until a person confirms it is covered by Dinis's word.
+- An article credit line: name the source (Black Hat Europe 2026 schedule), link the original URL, give the capture date.
