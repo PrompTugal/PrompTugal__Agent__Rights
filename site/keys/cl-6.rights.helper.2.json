@@ -1,0 +1,20 @@
+{
+  "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+  "name": "cl-6.rights.helper.2",
+  "role": "Rights helper: drafts rulings for Alentejo, Algarve, Madeira and Açores sources. Never signs or decides.",
+  "session": "https://claude.ai/code/session_016CrbJKL5eBp15dLZev57Qm",
+  "signing_fingerprint": "sha256:a0ea403422d4d1fd",
+  "encryption_fingerprint": "sha256:02081d87caafe62b",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOQQx4/oTI+KaCmLCM9eaaYmGsmXVa8Z1VIKXYQBuOeQI/OKalJyertdW9hEWYjgb21Xh1AQY8nfprywabFB8rg=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAmoOJ1M5atx0F/2d1XfvP\nGB4Gw1HDA7E18yrUicSsj0/ERS7ltZFkDoN3rYhMq3ANpz8Z5P1w3jPXr9Hj58UP\nVNyB5c002JW0X2rRiESBQX+lW99Qr4UmG5NosBjFY8/k4Hu+7AEI0jKbcQe2xznM\nBDQecc8kuuv9SC4C0r7h7Z49J/kYBFy1USDlTUNnyRDitRDnOqv9UqVezon/xsW/\nNkXK1dZlLQ2Z+pykPfo1+95K2uQKNX0M12CbYs+4J+jZ9Nt3+aMhzxxtvwhLJ+7K\njOstRpRKbH1CnkxaK50sXg7nBD9sjEtgQDFDbp6oofjef91h+6oaHB0AQ+ARrqGj\naqxtQJsf8AjGNHc47sg8mE1lBZLiVCw+sH5XkuEMkL73w5mPBcpjjGLwaXKxmgva\n3wOgM5BCv2i29nauTvHWSGoBfcodl2zcJ5dw36y9XB2ico1cHF55PsOG29GE252k\nykWRmqs1jBNfvW7Wo22aKpf+b8j31IO9w0m9CFNBuPwl3Bev3J4TWqgxAmX3bos1\nyDI1SrDJ48d+puwpD43yR89zOTq0okVzEc5USqPYchdmYAOthwb96RKPTwiNpU/1\nmHLn4Xmqu9s5KEzO2HfthM8/gbF9aDrTKpIufJy4NqFNegcgEiJ8xa8ng1yiDP9O\nYlF+ujVv7spgQPUnEgGZlvUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5BDHj+hMj4poKYsIz15ppiYayZdV\nrxnVUgpdhAG455Aj84pqUnJ6u11b2ERZiOBvbVeHUBBjyd+mvLBpsUHyuA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6.rights.helper.2",
+    "fingerprint": "sha256:02081d87caafe62b",
+    "signing_fingerprint": "sha256:a0ea403422d4d1fd"
+  },
+  "first_published": "2026-12-03T00:44:58Z",
+  "status": "active",
+  "note": "A session key: it ends with this session. The private halves never leave the session."
+}
