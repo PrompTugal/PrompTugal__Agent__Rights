@@ -1,0 +1,20 @@
+{
+  "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+  "name": "cl-6.rights.helper.1",
+  "role": "Rights helper for PrompTugal.news: drafts rulings for Norte, Centro and Lisboa e Vale do Tejo; never signs or decides.",
+  "session": "https://claude.ai/code/session_016CrbJHuSXyvhGcVspAT99k",
+  "encryption_fingerprint": "sha256:4dc84f2e1a2418d0",
+  "signing_fingerprint": "sha256:9f89bcd0e19aabec",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLh5Z5sTLM9XXdmOus22H65hcOzeb/08NnaSqLB/oxBudTdchU38Sm2vRPP+UZZ8ywPtF1gCQS6hGkVJTLzN4+g=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxz20K5Xdj30/2MDIVTcU\nEsrrVmG3/b/wCGJjP1CfmZu5lNWYslcRMEpxqqQy4mWHJ13zhFTb1RoPkIaipH1c\nU1TgCNNk49F75bkQ4Lab1UGtpi2nLpE3DgW0ASQxOsjzl902Q63Oq+1ddtNWzbUy\n+HaIBezBmV0ZCg0mRM/dqp0SXmm60YO4VGSpZKDOpR1JpZz538/NMR6V8R3Fp21q\ndt+mEBjG9oyhg6hEgdtGoZOyorBP1VUUKmbMyAJ2r/I2l+3rurvFlblgmsqLZ9x4\nDpxKLQv/w/cWAnd/qY2pfaNuHHNhM5aPDr9vyuknl2JaTiZnTzOCBCoK0nZEb1AH\nEw5u6rKTGBv5ig2KVuiODlN7cRTrwcVRrhZw7kEzcnx9bfGpkjTyuVHOjxfc77Wm\nXxyQJoOUmyU0q+dlQ6ZRgQRPFbw77zk6uq+jIY4OL6xkBk+liFshwTgbWwb18BQC\noza3gduOWtpOAp6nd+kE/UA7+IZ9Sk+ZBe9w2jsQlQ8FoY2JwXYP+oloKf5eKyOY\nd7bR61hte0vRTaBcpmatXQjSO5gTkosl3AcKmB/7+F3fyzO151dEuzz/xQVTTqci\npa4XeVadH2HySvCLfKSbxP68wzQ5SnJO5W2rlYjKFoxNq7Z6CkFPHqIuJmNMJsQi\nTWd5RLCFROglIn5nXomBzxcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEuHlnmxMsz1dd2Y66zbYfrmFw7N5v\n/Tw2dpKosH+jEG51N1yFTfxKba9E8/5RlnzLA+0XWAJBLqEaRUlMvM3j6A==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6.rights.helper.1",
+    "fingerprint": "sha256:4dc84f2e1a2418d0",
+    "signing_fingerprint": "sha256:9f89bcd0e19aabec"
+  },
+  "first_published": "2026-12-03T00:44:59Z",
+  "status": "active",
+  "note": "A session key: it ends with this session. The private halves never leave the session."
+}
