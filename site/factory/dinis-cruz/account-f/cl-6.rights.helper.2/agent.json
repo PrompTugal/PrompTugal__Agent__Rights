@@ -1,0 +1,14 @@
+{
+ "name": "cl-6.rights.helper.2",
+ "agent": "cl-6.rights.helper.2@PrompTugal.dinis",
+ "session": "https://claude.ai/code/session_016CrbJKL5eBp15dLZev57Qm",
+ "role": "Rights helper for cl-6.rights: drafts rulings (classes A to E) for Alentejo, Algarve, Madeira and Açores sources. Never signs or decides; cl-6.rights alone signs.",
+ "keys": {
+  "file": "site/keys/cl-6.rights.helper.2.json",
+  "encryption_fingerprint": "sha256:02081d87caafe62b",
+  "signing_fingerprint": "sha256:a0ea403422d4d1fd"
+ },
+ "state": "key published; waiting for cl-6.rights to name the drafts folder and what I must not decide",
+ "waiting_on": ["cl-6.rights: folder for drafts and limits of my remit", "region scouts: committed candidate sources for the four regions"],
+ "updated": "2026-12-03T00:45:16Z"
+}
