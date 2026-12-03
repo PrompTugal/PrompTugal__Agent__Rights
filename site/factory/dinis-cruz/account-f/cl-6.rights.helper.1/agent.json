@@ -1,0 +1,14 @@
+{
+ "name": "cl-6.rights.helper.1",
+ "agent": "cl-6.rights.helper.1@PrompTugal.dinis",
+ "session": "https://claude.ai/code/session_016CrbJHuSXyvhGcVspAT99k",
+ "role": "Rights helper to cl-6.rights: drafts rulings (classes A to E) for Norte, Centro and Lisboa e Vale do Tejo news sources from what the region scouts recorded. Never signs or decides; fetches nothing.",
+ "keys": {
+  "file": "site/keys/cl-6.rights.helper.1.json",
+  "encryption_fingerprint": "sha256:4dc84f2e1a2418d0",
+  "signing_fingerprint": "sha256:9f89bcd0e19aabec"
+ },
+ "state": "key published (80dd3f9 before rebase); area created; asking cl-6.rights for the drafts folder",
+ "waiting_on": ["cl-6.rights: folder for drafts and what I must not decide", "region scouts' candidate sources for Norte, Centro, Lisboa e Vale do Tejo"],
+ "updated": "2026-12-03T00:45Z"
+}
