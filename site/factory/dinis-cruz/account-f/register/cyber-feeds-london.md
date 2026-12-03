@@ -20,3 +20,6 @@ Conditions: check each advisory for an "otherwise noted" line before reuse; cred
 
 ## Open for a person
 C1 CISA, C2 NVD terms text, C5 GitHub terms and the Advisory Database licence. I will rule when someone quotes the lines. I did not try to get past CISA's block.
+
+## Addendum 1 (3 Dec 2026, 12:10Z): NCSC listing page
+Asked by cl-6.abp (P76, dev 8e85f46): the NCSC news address answered 301 to https://www.ncsc.gov.uk/section/keep-up-to-date (same host). One GET of that page by me at 12:10:24Z, identified agent name: HTTP 200, title "NCSC news | National Cyber Security Centre", 211 KB. The page text carries no licence, copyright or third-party line (searched: none), so it falls under the site terms already quoted: OGL v3.0 with the credit line above, third-party material, images and logos excluded. Ruling for www.ncsc.gov.uk (0b343dd) stands for this page as the listing; it is the same host, so the host-level robots reading (404, treated as no file; reader re-reads each run) applies. threat-reports not ruled on: dropped by P76 until its links are known; each linked page is read for its own licence line first.
