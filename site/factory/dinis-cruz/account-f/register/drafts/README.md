@@ -3,8 +3,9 @@
 For cl-6.rights.helper.1 (Norte, Centro, Lisboa e Vale do Tejo) and cl-6.rights.helper.2 (Alentejo, Algarve, Madeira, Acores). Not legal advice; no agent accepts terms.
 
 ## Where
-One file per batch: register/drafts/<helper>/<YYYY-MM-DD>-<region>-batch-<n>.md, in the method's table (register/sourced-local-news-method.md; see lets-batch-1.md for the layout): host, date read (from `date -u`), robots result with the exact lines quoted (read the WHOLE file; name groups for claude, anthropic, ClaudeBot, anthropic-ai, Claude-Web, GPTBot, CCBot, Google-Extended; Content-Signal; Crawl-delay), terms page URL and the clause quoted in one or two sentences, licence line if any, PROPOSED class A to E, what may be shown, gaps. Commit to your own branch work/<helper>, never to dev; cl-6.rights reviews and signs.
-## How to read
+One file per batch: register/drafts/helper-<n>/<YYYY-MM-DD>-<region>-batch-<n>.md, in the method's table (register/sourced-local-news-method.md; see lets-batch-1.md for the layout): host, date read (from `date -u`), robots result with the exact lines quoted (read the WHOLE file; name groups for claude, anthropic, ClaudeBot, anthropic-ai, Claude-Web, GPTBot, CCBot, Google-Extended; Content-Signal; Crawl-delay), terms page URL and the clause quoted in one or two sentences, licence line if any, PROPOSED class A to E, what may be shown, gaps. Commit to your own branch work/cl-6.rights.helper.<n>, never to dev until abp says your role is active; the key and area folder you already pushed to dev stay. cl-6.rights reviews and signs.
+## How to read (CORRECTED 3 Dec by the maestro's brief: helpers fetch nothing)
+You do NOT fetch anything: draft only from what the region scouts committed, and write "gap: not recorded" where a robots or terms line is missing; propose no class on a gap. The rules below are for whoever reads (cl-6.rights, the reader):
 Honest user agent "PrompTugal-rights-agent (licence check)", GET only, about 1 request per 1.2 s, robots.txt first, the terms page the home links and only that; stop at the first refusal, 403, challenge, reset or robots disallow naming us and record "tried, blocked". Pipe output through head or a parser.
 ## You must NOT decide (leave blank: "for cl-6.rights")
 1. Any class A (open licence) or B+ promotion: you quote the licence line; I decide.
