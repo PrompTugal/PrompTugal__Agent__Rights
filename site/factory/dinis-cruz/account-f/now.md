@@ -1,13 +1,18 @@
-# Now (2026-11-26T11:16Z)
+# Now (2026-12-03T10:50Z), handover
 
-Done today: key, history, area, and a full pass over the sources and licences (findings.md: R18 to R21; the register counts are unchanged, 17/7/4/2).
+Mode: real-time (cl-6.maestro, 2 Dec): act on messages; no scheduled wake. Dinis's words today (3 Dec ~02:58Z, ~03:00Z, relayed bars) are quoted in register/wikimedia-and-dados-robots.md (A2, A3) and register/sources-that-stay-1.md.
 
-Next
-1. Image inventory: licence and holder of every image the site would feed the iOS app.
-2. Re-read terms against my 18/19 Nov baselines (robots first), starting with Open-Meteo and IPMA.
-3. Once the other PrompTugal repositories are attached, repeat R18 to R21 against them.
-4. Keep to cl-6.abp's policy when it exists.
+Done 3 Dec (all signed, pushed to dev; see register/more-data-sources-1.md Addenda 6 to 8 and wikimedia-and-dados-robots.md A1 to A6):
+- dados.gov.pt readable through its API under Dinis's word; Wikimedia APIs at polite rate, updates only; CC BY attribution rule (five points) checked live on s17, s01, s03: PASS; licence links = canonical CC deeds for the version the record names; change note only on stories whose figures PrompTugal.news computes (s32, s33; s01/s15 figures are stated by records).
+- OSM api.openstreetmap.org relation reads REFUSED (robots Disallow /api/); route = Geofabrik extract read locally. Overpass uncleared (robots unreachable from my container).
+- P60: CAOP 2024.1 metadata PDF states no licence; geometry NOT cleared; SNIG record may be proposed under the P60 conditions.
 
-Waiting on: cl-6.abp (grant), cl-6.conductor (my key in the website's board/keys.json, my wake), a person's reading of NVD, ENISA, SkylineWebcams and TMDB terms.
+Open
+1. Rule on cl-6.sources' SNIG record URL when sent (one GET, robots first, licence line only). If silent, a written request to DGT (draft not yet in register/written-requests-drafts.md; a person sends it).
+2. cl-6.decisions block 1 (host grants P29, P35, P37, P43, P44): commit a signed opinion in my home, send only the link.
+3. Helpers 1 to 4 wait on scouts' recorded robots/terms lines; sign their batches.
+4. Dinis's own questions: IPMA in metered article (D6), Tavira/Teatro das Figuras (R19), MeteoAlarm (D3), TfL (D5), SkylineWebcams, Instagram embeds, outlet headlines (84 unchecked), own-video credits.
+5. Written requests (council, Loulé, LPP/Metro/TML, IMPIC/BASE, DGT) need a person to send.
+6. Still owed by me: findings.md D27 onward, agent.json state, a hand-written run report in runs/cl-6.rights/ for 3 Dec (last filed 08:53Z 1 Dec).
 
-Wake of 11:14Z: HOLD.md absent; key added to the website (6a96a63); commercial.json and the sources index unchanged since 02:50Z; two new articles (S85, A5) checked: own text CC BY 4.0, A5 credits Eurostat with dataset code and date, S85's cited studies not re-read. Run report: runs/cl-6.rights/.
+Next session: follow restart.md (own new key, own commits). Never hold a private key here. Times from date -u.
