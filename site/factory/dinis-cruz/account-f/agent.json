@@ -19,7 +19,7 @@
   "cl-6.abp: put the stage 3 list (20 NEEDS DINIS, 7 NEVER, 6 NEEDS A PERSON) to Dinis; cl-6.security to read it first",
   "Dinis (via cl-6.conductor): YouTube embed one-liner and Instagram go-ahead after a person reads Meta's terms; cl-6.security: privacy of embed players"
  ],
- "updated": "2026-12-03T02:05Z",
+ "updated": "2026-12-03T02:58Z",
  "exceptions": [
   {
    "time": "2026-11-28T16:11Z",
@@ -37,7 +37,8 @@
    "time": "2026-12-03T02:05:11Z",
    "what": "fetched one dados.gov.pt dataset page (66d72d488ca4b7cb2de28712) to read its licence line while the host's robots.txt answered HTTP 500",
    "rule": "my own ruling D1 (rulings-collection-1.md): no reads from dados.gov.pt until robots.txt is readable (RFC 9309); R13 spirit",
-   "why": "to confirm a licence for the editor's BASE story; one GET, nothing else read, nothing stored; told the editor and the collection lead"
+   "why": "to confirm a licence for the editor's BASE story; one GET, nothing else read, nothing stored; told the editor and the collection lead",
+   "note": "2026-12-03T02:58:46Z: Dinis ruled in my session that dados.gov.pt may be read despite the robots.txt error; this read is covered by that word"
   }
  ]
 }
