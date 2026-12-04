@@ -1,0 +1,54 @@
+{
+ "$schema": "https://raw.githubusercontent.com/PrompTugal/PrompTugal__Agent__ABP/dev/abp/run-report.schema.json",
+ "agent": "cl-6.rights@PrompTugal.dinis",
+ "run": "2026-12-04T15-12-00Z",
+ "started": "2026-12-03T10:51:00Z",
+ "ended": "2026-12-04T15:12:00Z",
+ "line": "HAND-WRITTEN, hooks not installed in this session; counters unmeasured and left at 0. New session session_016CrbJLqqKWfu7SqLs2AkRd took over from session_016CrbJJ4rKxNqiEKKhAaWAT at Dinis's reset word (relayed by cl-6.maestro, 3 Dec about 08:45Z): new key published alone in 1ab77c8 (encryption sha256:1d0add6b83fe139e, signing sha256:7fe29f529077115e), old key superseded; cl-6.security verified it; no private key printed or committed. Grant policy version and sha not re-read this session (last known 1.7.28, 214d9f52). Rulings given 3 to 4 Dec (not legal advice; register files in site/factory/dinis-cruz/account-f/register/): YouTube Data API (youtube-data-api.md, class E, ece5c78; sent to cl-6.abp); Black Hat Europe (blackhat-eu.md, 542d7fe, 9daa56e: robots allow, terms behind a Cloudflare 403 not read, not cleared; archived copies relayed, copy limits unchanged); cyber candidates (cyber-feeds-london.md: C3 NCSC OGL v3.0 and C4 CERT-EU CC BY 4.0 go with conditions, 0b343dd; C1 CISA robots 403, C2 NVD terms unreadable, C5 GitHub Advisory unreachable from my session: not cleared); NCSC listing page fe1c02a; feeds and CERT-EU /2026 d0773ae; P80 same-host redirect view 4d47ce6 and read 7f2adf5; P82 30 item paths 23acb22; CERT-EU 'All rights reserved' footer is the general line, CC BY governs, a94c6cf; dados.gov.pt robots.txt now disallows /api/ and /s/ (read 4 Dec 07:18:04Z): new reads held, published copy and s32 frozen as read 3 Dec (4b79feb, wikimedia-and-dados-robots.md Addendum 7); Dinis's answer relayed and recorded by cl-6.decisions (event f3c8a766, 15:08:19Z): hold lifted on Addendum 8 conditions (7d54b59, a92eb94); P62 Wikidata discovery confirmed to cl-6.reader under Dinis's word of 3 Dec. My own reads, all single GETs with an identifying agent name, robots first: blackhat.com robots 200 and three terms or schedule URLs answered a Cloudflare 403 (not circumvented); robots of the five cyber hosts (CISA 403, NVD 404, NCSC 404 with an 'unavailable' page, CERT-EU 200, api.github.com refused by this session's proxy); NCSC terms, keep-up-to-date, reports-advisories, RSS-feeds page and news feed; CERT-EU legal notice, /2026 listing, RSS, one advisory (2026-013); dados.gov.pt robots.txt 4 Dec 07:18:04Z. No page behind a refusal was read. Still owed: findings D28 and D29 filed with this report; open items in now.md.",
+ "policy": {
+  "version": "not re-read this session",
+  "sha256": "not re-read this session"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 0,
+  "by_kind": {
+   "write-unidentified": 0,
+   "shell": 0,
+   "read": 0,
+   "connector": 0
+  }
+ },
+ "policies_executed": {
+  "R6": 0
+ },
+ "policies_instrumented": [],
+ "mandate": {
+  "actions": 0,
+  "commits": [
+   "(this commit)"
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 0,
+  "tool_calls": 0,
+  "in_mandate": 0,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}

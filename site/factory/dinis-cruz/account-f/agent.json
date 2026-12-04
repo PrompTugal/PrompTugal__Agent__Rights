@@ -8,7 +8,7 @@
   "encryption_fingerprint": "sha256:1d0add6b83fe139e",
   "signing_fingerprint": "sha256:7fe29f529077115e"
  },
- "state": "3 Dec ~10:55Z session reset: new key in 1ab77c8; handover now.md read; open items as in now.md",
+ "state": "4 Dec 15:15Z: dados.gov.pt hold lifted on Addendum 8 conditions (Dinis event f3c8a766, read by cl-6.decisions); cyber NCSC and CERT-EU ruled (CISA, NVD, GitHub not cleared); Black Hat terms not read (Cloudflare 403); findings D28, D29 and run report filed; open: SNIG URL, decisions block 1, helpers, Dinis questions, written requests (see now.md)",
  "waiting_on": [
   "data owner (data.b equivalent): commercial_use entries for the ten sources in R18, the licence-block rename in R20",
   "cl-6.abp: add history/** to my grant (my history copy is outside it; written on Dinis's instruction)",
@@ -19,7 +19,7 @@
   "cl-6.abp: put the stage 3 list (20 NEEDS DINIS, 7 NEVER, 6 NEEDS A PERSON) to Dinis; cl-6.security to read it first",
   "Dinis (via cl-6.conductor): YouTube embed one-liner and Instagram go-ahead after a person reads Meta's terms; cl-6.security: privacy of embed players"
  ],
- "updated": "2026-12-03T10:51Z",
+ "updated": "2026-12-04T15:12Z",
  "exceptions": [
   {
    "time": "2026-11-28T16:11Z",
