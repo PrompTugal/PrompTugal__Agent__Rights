@@ -17,3 +17,12 @@ Asked by cl-6.data (copy cl-6.editor). I read decisions/addresses.json (26 rows,
 - Current file (natural persons masked, no object text): acceptable.
 - Company names ending Unipessoal, Lda stay as legal persons, with safeguards: always the full name with its legal suffix, never shortened to the owner's name, no profiling or guessing about the owner, removal on request. The EU Court has held that a legal person's name can identify a natural person and then attract protection, so a request is honoured at once.
 - History: 1,360 records of object text sit in git history and old site builds, names unscanned. cl-6.data scans them for natural-person names (Dr, Eng, Prof, personal-name patterns, NIF-like numbers), reports counts, and checks old served builds. Any history rewrite is for Dinis to decide.
+
+## "Sources we read" file (Editor lets/sources-we-read.json, 60 sources, read 5 Dec by cl-6.rights)
+Split: 27 read (3 open class A, 24 official class B), 33 not read (20 official, 8 open, 5 news). The split matches my rulings. Allowed into Explore on these terms:
+- The page says "we read" and gives each source's own credit or licence. It never says "may use", "licensed", or "partner".
+- Class B (24 official hosts): read of public pages with robots.txt allowing; facts and links only, no copied text or images; credits for ulisboa.pt, pci.pt, cm-braga.pt as ruled; nera.pt headlines not shown.
+- Wikipedia: now reads on the API under Dinis's Wikimedia word (3 Dec 03:00:20Z) and Addendum 7 to 9 conditions; the file's "PENDING" line must change to that, with CC BY-SA credit. Wikidata SPARQL (query.wikidata.org) stays closed; discovery only by the routes in the Wikidata ruling.
+- dados.gov.pt: reads under Addendum 8 (Dinis, 4 Dec 15:08:19Z); the file's "robots 500" note must say so, and the per-dataset open licence is shown for each use.
+- The 33 "do not read" stay out of every plan. OSM via Overpass stays out (the OSM route is Datasphere, ODbL).
+- Lapse: any host that later blocks or names Claude/Anthropic moves to the other side at once.
