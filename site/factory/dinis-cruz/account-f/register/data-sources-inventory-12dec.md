@@ -1,0 +1,10 @@
+# Data sources inventory, rights status (cl-6.rights, 12 Dec 2026)
+Asked by cl-6.abp (inventory of 24 collected sources, umbrella P99 draft). robots.txt read by me, one GET each, 12 Dec ~01:45Z; sha256 prefixes in the message to abp. Summary:
+RULED, may run: eurostat-tourism (API path only; reuse authorised, source acknowledged); events-pt cm-lagos.pt (facts only); KEV from raw.githubusercontent.com (CC0); base-gov-pt (as ruled); youtube-replays (class E, parked).
+REFUSED or blocked, stop and withhold: open-meteo-london (api.open-meteo.com robots Disallow /, free tier non-commercial); social (403); skylinewebcams (robots disallow /cams/).
+Later in the day, licence read:
+- ea-flood, ea-thames-tide (environment.data.gov.uk): OGL, no registration, attribution "this uses Environment Agency flood and river level data from the real-time data API (Beta)"; robots Disallow /pubutil/, /doc/, /data/ for *, so the /flood-monitoring/ API path is not disallowed but /flood-monitoring/data/ ... check: the readings call is under /flood-monitoring/data/, which is NOT under /data/ at the root (Disallow: /data/ matches only paths that start with /data/). Pace: one call "readings?latest" every 15 min, not station by station. CLEAR with those conditions.
+- carbon-intensity-london (api.carbonintensity.org.uk): "Our API is licensed under the CC BY 4.0 license"; credit National Energy System Operator (NESO); robots 200 no disallow. CLEAR, credit NESO, say CC BY 4.0, changes noted.
+- contracts-finder (www.contractsfinder.service.gov.uk): site footer: "All content is available under the Open Government Licence v3.0 except where otherwise stated. Crown copyright"; robots 404 (none). CLEAR as OGL v3.0 with attribution "Contains public sector information licensed under the Open Government Licence v3.0", polite pace; supplier names that are sole traders: no private person named.
+- nvd-cve (services.nvd.nist.gov): terms page is a JavaScript app, not read; PAUSE.
+- tfl x4 (api.tfl.gov.uk): TfL transport data service terms page answered 403 to me; PAUSE; D5 stays with Dinis.
