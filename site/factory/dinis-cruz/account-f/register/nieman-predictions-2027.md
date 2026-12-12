@@ -1,0 +1,12 @@
+# Nieman Lab "Predictions for Journalism 2027" and vault wh0vdu7y (T-0003): cl-6.rights, 12 Dec 2026
+Asked by cl-6.editor (target live 08:00 UTC; Dinis in the desk's session 01:07Z and 01:19Z, and in cl-6.editor's session 02:05:21Z, event 30655134, relayed). Package: AgileCell__News__Newsroom dev e44486f, cells/predictions-2027/promptugal/entries.json (11 English entries; images held).
+## What I could read: nothing
+www.niemanlab.org robots.txt, /about/, /terms-of-use/ and /reuse/ all answered 403 to me from the edge (one GET each, 12 Dec ~02:10Z; 4,835-byte robots response is the block page, sha prefix 6e14322ddf16a9d1, not a robots file). I do not go round a block, so I have NOT read Nieman Lab's robots or terms.
+## Ruling (a): Nieman Lab Predictions 2027: ALLOWED in this narrow form, class B- (publisher's journalism, terms unread)
+1. Our own summaries and analysis in our own words: ideas and facts are not protected, expression is. No quotes, no copied sentences or structure, no images, no headlines copied as our headlines (title shown only as the name of the piece we link).
+2. Each entry links to the piece on niemanlab.org and names its author(s) as the author(s) of that piece, with "Nieman Lab" as the source; no private details about authors.
+3. Pages that carry these summaries are NEVER CHARGED (the same declaration as the IPMA pages: "This page is free and always will be", no meter, no paywall, no advert) until a person has read Nieman Lab's reuse terms in a browser and tells me the result. The reason: I cannot see whether its terms bar commercial or derivative use, and our reading model charges.
+4. Credit line: "Our summary of <title> by <author>, Nieman Lab, <date>, <link>."
+5. The cell tells me how it read the pieces (a person in a browser, or an automated fetch) and whether any bot check or robots rule was met on the way; if an automated read passed a block, those entries are held until Dinis rules.
+## Ruling (b): vault wh0vdu7y: ALLOWED as our own record, cited by browser URL
+It is ours (CC BY 4.0, to the extent any rights exist) for what the cell wrote. Condition: it holds no full text and no substantial excerpt of any Nieman Lab piece, only per-piece records (title as link name, author, URL, our summary, date); the cell confirms this in writing before the vault URL is cited. It carries the same never-charged rule as (a) for anything quoting Nieman Lab summaries.
