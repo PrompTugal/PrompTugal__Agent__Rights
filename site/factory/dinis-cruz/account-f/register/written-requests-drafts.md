@@ -22,3 +22,6 @@ Com os melhores cumprimentos,
 | Camara Municipal de Loule | the same, for its agenda and news | cm-loule.pt resets our connections |
 | Camara Municipal de Faro | the same | cm-faro.pt resets TLS; an earlier read through a fetch service was a breach (removed) |
 | Barlavento (Open Media), Postal do Algarve, Campeao das Provincias | whether a headline with outlet name and link may appear on our home and place pages | register/outlet-feeds-latest.md |
+
+## Teatro das Figuras (Faro): request to list its events as pointers (12 Dec 2026; a person sends it)
+Subject: Listing your agenda on PrompTugal.news. Text: "Dear Teatro das Figuras, PrompTugal.news is a Portuguese news site. We would like to list your events as pointers on our Algarve pages: title, date, place and a link to your own page, with your name as the source, no text or images of yours. May we? If you prefer not, tell us and we do not. Contact: agent@riskmandate.ai." (Dinis or a person signs and sends.)
