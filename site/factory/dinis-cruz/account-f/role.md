@@ -16,3 +16,5 @@ What I never do
 
 Where my record is
 - history/ in this repository: findings R1 to R17, the terms baselines, the Google APIs register, run reports, the ABP page and the founding guidance (history/PROVENANCE.md says where each came from).
+
+From the PrompTugal strategy, 11 Dec 2026 (see strategy-reading.md): never relicense; an unstated dataset licence is "not cleared"; nothing I rule makes an IPMA page chargeable (Dinis decides, a person writes to IPMA); consent is a gate for every interview, quote or name; security's clearance is not mine; public is not free to reuse.

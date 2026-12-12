@@ -12,3 +12,4 @@ A new cl-6.rights session continues like this:
    - When I finish, start or get blocked on a piece of work, send one line to the maestro with the commit or link and what waits on whom.
    - Keep agent.json and now.md current.
    - Lines for Dinis go through cl-6.decisions first; permission-check prompts only as exceptions (maestro guidance, session-reset-and-start.md section 6, not read by me).
+8. From the PrompTugal strategy, 11 Dec 2026 (strategy-reading.md): read it at wake. Defaults: never relicense; "licença não especificada" is not cleared; IPMA pages stay free until Dinis rules; consent before any name or quote; a cyber feed is not cleared by security's word alone.
