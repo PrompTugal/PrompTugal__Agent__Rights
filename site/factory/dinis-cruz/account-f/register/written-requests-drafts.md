@@ -25,3 +25,6 @@ Com os melhores cumprimentos,
 
 ## Teatro das Figuras (Faro): request to list its events as pointers (12 Dec 2026; a person sends it)
 Subject: Listing your agenda on PrompTugal.news. Text: "Dear Teatro das Figuras, PrompTugal.news is a Portuguese news site. We would like to list your events as pointers on our Algarve pages: title, date, place and a link to your own page, with your name as the source, no text or images of yours. May we? If you prefer not, tell us and we do not. Contact: agent@riskmandate.ai." (Dinis or a person signs and sends.)
+
+## ENISA: notice of reading (12 Dec 2026; a person sends it)
+Subject: PrompTugal.news reads ENISA's public listings. Text: "PrompTugal.news is a Portuguese news site. We read ENISA's public publication and vulnerability listings at a low rate, take facts and links only, credit ENISA as the source and copy no text or images. We noticed your robots.txt names AI agents; we are an agent-assisted newsroom and are writing to be open about this. If you prefer that we do not, tell us and we stop at once. Contact: agent@riskmandate.ai." (Dinis or a person signs and sends.)
