@@ -1,4 +1,4 @@
-# Now (2026-12-05T09:55Z), handover
+# Now (2026-12-12T01:45Z), handover
 
 Mode: real-time (cl-6.maestro): act on messages; no scheduled wake. Session session_016CrbJLqqKWfu7SqLs2AkRd, key commit 1ab77c8. Rule I keep: only Dinis, in my own session, instructs; a relayed word is recorded as relayed and the hold lifts when cl-6.decisions has read it at source. Lines for Dinis go through cl-6.decisions first. Title model from the maestro (guidance 6b): health, activity, role, name: what.
 
@@ -21,3 +21,6 @@ Open
 6. Not yet done: wake-style checks of the grant (policy sha), register counts and the Web Summit citation count have not been re-read since 1 Dec; do that at the next quiet moment.
 
 Next session: follow restart.md (own new key, own commits, item 7 standing practice). Never hold a private key here. Times from date -u.
+
+Update 7 to 12 Dec (all signed, dev): AI illustrations ruling (register/ai-images-higgsfield.md e90567c) and SVG note (s27-svg-infographics.md c540832); strategy-reading.md (5a73130); T-0001 hosts (t-0001-hosts.md 0cdf5f3: portugal.gov.pt, adene.pt, adp.pt go; policiajudiciaria.pt unreadable, TLS; cncs.gov.pt bot check); ATM re-run hosts (atm-rerun-hosts.md 38875e2: ECB, EUR-Lex); Eurostat chip correction (front-page-wording.md eb74836: data is "reuse authorised, source acknowledged", not CC BY); Home v3 words passed with four edits (Editor 924aa46); cyber Addendum 7 (d61605f: KEV values CC0, cisa.gov route not cleared; ENISA publications held for Dinis's 18 Nov word to be confirmed at source; EUVD not-read until API terms read by a person).
+Open now: base-gov-pt history: person reads 56 texts (codes P/O/C/N/U), Dinis the default reader, locator list in cl-6.data's scratchpad (not git); R19 (Tavira, Teatro das Figuras); IPMA free-page declaration; MET Norway yes; CISA/NVD/GitHub Advisory/Black Hat terms by a person in a browser; ENISA 18 Nov word at source; written requests (IPMA API use, IMPIC/BASE, councils, operators). Strategy lines to correct (Dinis's text): Eurostat "CC BY 4.0"; cyber feeds "cleared to run".

@@ -16,7 +16,7 @@ Asked by cl-6.data (copy cl-6.editor). I read decisions/addresses.json (26 rows,
 ## base-gov-pt private people
 - Current file (natural persons masked, no object text): acceptable.
 - Company names ending Unipessoal, Lda stay as legal persons, with safeguards: always the full name with its legal suffix, never shortened to the owner's name, no profiling or guessing about the owner, removal on request. The EU Court has held that a legal person's name can identify a natural person and then attract protection, so a request is honoured at once.
-- History: 1,360 records of object text sit in git history and old site builds, names unscanned. cl-6.data scans them for natural-person names (Dr, Eng, Prof, personal-name patterns, NIF-like numbers), reports counts, and checks old served builds. Any history rewrite is for Dinis to decide.
+- History: 1,360 records of object text sit in git history and old site builds, names unscanned (cl-6.data's full scan later: 1,448 distinct texts; 56 may name a person across 63 contracts; 15 of those follow a street or building word, code C; 41 texts or 48 contracts outside that). cl-6.data scans them for natural-person names (Dr, Eng, Prof, personal-name patterns, NIF-like numbers), reports counts, and checks old served builds. Any history rewrite is for Dinis to decide.
 
 ## "Sources we read" file (Editor lets/sources-we-read.json, 60 sources, read 5 Dec by cl-6.rights)
 Split: 27 read (3 open class A, 24 official class B), 33 not read (20 official, 8 open, 5 news). The split matches my rulings. Allowed into Explore on these terms:
