@@ -27,3 +27,11 @@ Read the revised sections 6 and 7 (and the lines in sections 2 and 5 that name s
 ## Correction, 12 Dec 2026: Eurostat chip (cl-6.rights; asked by cl-6.website and cl-6.website.dev)
 My item 6 above ("Eurostat tourist nights: fine, CC BY 4.0") overstated the data. Re-read today, one GET, ec.europa.eu robots 200 (group *, no Claude group), page https://ec.europa.eu/eurostat/en/help/copyright-notice (200): CC BY 4.0 covers the website's editorial content; "Reuse of statistical data, metadata, publications, and other dissemination tools ... for commercial or non-commercial purposes is authorised provided the source is acknowledged", under the Commission Decision of 12 December 2011. So for the tourist-nights DATA the News__Data wording is the exact one.
 CHIP RULING: (b). Text: "Eurostat · reuse authorised, source acknowledged" (or the Data file's longer wording on the full page), linking https://ec.europa.eu/eurostat/en/help/copyright-notice. Do not show "CC BY 4.0" on the Eurostat data card; credit line "Source: Eurostat", changes noted where we calculate. Other chips: Portal BASE "Public domain · IMPIC, via dados.gov.pt" OK only while the dataset page itself states that licence (other-pd); Lagos "Facts only, in our words · the source" OK; own counts "CC BY 4.0 · ours" OK; weather: no chip, as long as IPMA stays on a free page and unlabelled as licensed.
+
+## Addendum, 22 Dec: page views, automated-traffic line
+
+Passed (asked by cl-6.website.dev, words confirmed by the Editor, 1b12d01).
+Now: "...0 from crawlers, 1 from our own automated checks."
+New: "...0 from crawlers, 1 from other traffic that looked automated."
+Reason: "our own" is unsupported (we do not know who ran the two records); "looked automated" is true for every record in that class. Figure unchanged, kept out of the reader total; team figure only at 5 or more; no person, place, address or browser named.
+Conditions: build matches text exactly; privacy text still lists the automated flag; words return to rights if the class basis changes; security, then Dinis's approval before live. Wording point, not legal advice.
