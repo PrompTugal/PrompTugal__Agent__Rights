@@ -35,3 +35,6 @@ SHA-256 sent by cl-6.website.dev for OBS_READER_EN, OBS_READER_PT and both foote
 
 ## Amendment, 22 Dec 11:5xZ (security's finding)
 The counter sends a second record when a reader first leaves or hides a page, with its own time to the minute. The time phrase in both privacy texts above now says so; nothing else changed, footer questions unchanged (times are a detail of page views and time open, which the question names; the full text is linked). Consent version stays 2: it has not been shown to anyone. Pause fix 5af9b6d: no words needed. This supersedes the pass of 58ae608.
+
+## Check of the build (website a375b70 on 5af9b6d, not pushed for part 2), 22 Dec 11:52Z
+Hashes sent for both privacy texts and both footer questions equal mine at 2f330ae. Pause fix lines read as pasted; part 2 obs.js edits reported as the same as 58ae608 (not re-pasted). PASSED, label included. Dinis should approve the text at 2f330ae by name before push.
