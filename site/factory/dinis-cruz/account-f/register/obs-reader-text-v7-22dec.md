@@ -29,3 +29,6 @@ PT: Podemos contar a sua visita? Contamos visualizações, o tempo que a página
 - Consent version: raise NV, so everyone is asked again (notice adds things counted).
 - Small counts: lead's rule passed. 1 to 4 "fewer than 5" everywhere (reader total, automated, crawlers, "Together" lines, referring sites, earlier-edition 4 Dec and its period total). 0 stays 0, which I accept because zero describes no one; the privacy sentence now says so. No hidden count may be recoverable by subtraction, including from period totals, weekly sums and other days.
 - Pause: see message to cl-6.website.dev; my view is that the text and the version raise ship as one change, soon; pausing is Dinis's call.
+
+## Check of the build (website 58ae608, not pushed), 22 Dec 11:38Z
+SHA-256 sent by cl-6.website.dev for OBS_READER_EN, OBS_READER_PT and both footer questions: all four equal the hashes I computed from this file at 293d09f. obs.js diff as pasted: NV 1 to 2, vote gated to () => false and the sending line removed, the two question texts; no PTObs caller found in build/ at cfe6435. views.mjs label now "from other traffic that looked automated". PASSED, label included. Conditions: security; Dinis approves the privacy text by name before push; the pushed commit is the one checked. I compared hashes and the pasted diff, not built pages.
